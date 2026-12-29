@@ -31,9 +31,8 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
-        "I like to play Minecraft!"
+        "server ip is UltraSMPS1-DoUY.aternos.me:19611",
+       
       ]
     },
     "chat-log": true,
